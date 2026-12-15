@@ -9,7 +9,7 @@
   body {
     margin: 0; min-height: 100vh; overflow-x: hidden;
    overflow-y:auto;
-    display: grid; place-items: center;
+    display: grid; align-items:start;justify-items:center;padding:25px0;
     font-family: Georgia, "Times New Roman", serif;
     color: #7c2854;
     background: radial-gradient(circle at 50% 35%, #fff0f7, #f5d5e9 48%, #d8c5ef);
@@ -88,7 +88,7 @@
     transition: max-height .8s ease, opacity .8s ease, margin .8s ease;
     line-height: 1.65; font-size: 17px; color: #79375e;
   }
-  .message.show { max-height: 180px; opacity: 1; margin-top: 20px; }
+  .message.show { max-height: 1000px; opacity: 1; margin-top: 20px; }
   .heart { position: fixed; bottom: -30px; z-index: 0; animation: float 8s linear infinite; opacity: .6; }
   @keyframes float { to { transform: translateY(-115vh) rotate(25deg); opacity: 0; } }
   .footer { margin-top: 18px; font-size: 12px; color: #a36d91; }
